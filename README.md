@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/assets/readme-cover.webp" alt="ASX Investigation Agent: a magnifying glass over rock strata" width="100%">
+</p>
+
 <h1 align="center">ASX Investigation Agent</h1>
 
 <p align="center"><strong>Evidence-first investigation for unusual ASX equity moves.</strong></p>
