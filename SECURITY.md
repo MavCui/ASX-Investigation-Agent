@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately through [GitHub Security Advisories](https://github.com/ZhanlinCui/ASX-Investigation-Agent/security/advisories/new). Do not open a public issue for a vulnerability, leaked credential or evidence-access bypass.
+Please report suspected vulnerabilities privately through [GitHub Security Advisories](https://github.com/MavCui/ASX-Investigation-Agent/security/advisories/new). Do not open a public issue for a vulnerability, leaked credential or evidence-access bypass.
 
 Include the affected commit or version, reproduction steps, expected impact and any suggested mitigation. Do not include real API keys, private provider responses, holdout labels or sensitive source documents.
 

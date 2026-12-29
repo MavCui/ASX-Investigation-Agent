@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZhanlinCui/ASX-Investigation-Agent/actions/workflows/ci.yml"><img alt="Release quality gates" src="https://github.com/ZhanlinCui/ASX-Investigation-Agent/actions/workflows/ci.yml/badge.svg" /></a>
+  <a href="https://github.com/MavCui/ASX-Investigation-Agent/actions/workflows/ci.yml"><img alt="Release quality gates" src="https://github.com/MavCui/ASX-Investigation-Agent/actions/workflows/ci.yml/badge.svg" /></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-1f6f70" />
   <img alt="React 19" src="https://img.shields.io/badge/React-19-1f6f70" />
   <img alt="Release candidate" src="https://img.shields.io/badge/status-release%20candidate-b26a2f" />
@@ -247,7 +247,7 @@ The full rationale is intentionally short: [Four core decisions](docs/decisions/
 Requirements: Python 3.12, Node.js 22 and pnpm 10.
 
 ```bash
-git clone https://github.com/ZhanlinCui/ASX-Investigation-Agent.git
+git clone https://github.com/MavCui/ASX-Investigation-Agent.git
 cd ASX-Investigation-Agent
 
 python3.12 -m venv .venv
@@ -300,7 +300,7 @@ The 24 recorded cases are synthetic policy sentinels, not historical accuracy ev
 - Historical cases can be incomplete when point-in-time primary sources are unavailable.
 - Provider entitlement, rate limits, schema drift and conflicting bars remain explicit report states.
 - The product supports investigation, not investment advice, prediction or trading execution.
-- Report security issues through [GitHub Security Advisories](https://github.com/ZhanlinCui/ASX-Investigation-Agent/security/advisories/new). See [SECURITY.md](SECURITY.md).
+- Report security issues through [GitHub Security Advisories](https://github.com/MavCui/ASX-Investigation-Agent/security/advisories/new). See [SECURITY.md](SECURITY.md).
 
 ## Documentation
 
